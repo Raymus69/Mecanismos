@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora_Velocidad_angular.MainPage"
+             Visual="Material"
+             BackgroundColor="#1B1A19">
+    <ScrollView>
+
+        <StackLayout VerticalOptions="Center"
+                 HorizontalOptions="Center"
+                 WidthRequest="310"
+                 >
+            <!-- Place new controls here -->
+            <Label Text="Análisis velocidad angular" 
+               FontAttributes="Bold"
+               FontSize="40"
+               HorizontalTextAlignment="Center"
+               TextColor="#90FF6E"
+               />
+
+            <Label>
+
+            </Label>
+
+            
+            <Label Text="Velocidad angular de una estructura de 4 eslabones" 
+            FontAttributes="Bold"
+            FontSize="20"
+            HorizontalTextAlignment="Center"
+            TextColor="White"
+            />
+
+            <Label>
+
+            </Label>
+
+            
+            
+            
+            
+            <Label TextColor="White">
+                Conversor de grados a radianes
+            </Label>
+
+            <Entry Placeholder="Grados " x:Name="Conversor"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+            <Button Text="Convertir" Clicked="Button_Clicked2" TextColor="Black"
+                BackgroundColor="#90FF6E"/>
+
+
+            <Entry Placeholder="Radianes transformados" PlaceholderColor="Gray"  TextColor="White" BackgroundColor="Black" x:Name="Radianes"
+               IsReadOnly="true"/>
+
+            
+            
+            
+            
+            <Label>
+
+            </Label>
+
+            <Label TextColor="White">
+                Ingrese los angulos en radianes
+            </Label>
+            <Label TextColor="#90FF6E">
+                Velocidad angular del eslabon 1-2
+            </Label>
+
+            <Entry Placeholder="Velocidad angular " x:Name="Velocidad12"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+
+
+
+            <Label TextColor="#90FF6E">
+                Eslabon 2
+            </Label>
+
+            <Entry Placeholder="Longitud 2" x:Name="l2"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+            <Entry Placeholder="Angulo 2" x:Name="a2"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+            
+            
+            
+
+            <Label TextColor="#90FF6E">
+                Eslabon 3
+            </Label>
+
+            <Entry Placeholder="Longitud 3" x:Name="l3"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+            <Entry Placeholder="Angulo 3" x:Name="a3"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+            
+            
+            
+
+            <Label TextColor="#90FF6E">
+                Eslabon 4
+            </Label>
+
+            <Entry Placeholder="Longitud 4" x:Name="l4"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+            <Entry Placeholder="Angulo 4" x:Name="a4"
+               Keyboard="Numeric"
+               TextColor="#FFFFFF"/>
+
+            <Button Text="Calcular" Clicked="Button_Clicked" TextColor="Black"
+                BackgroundColor="#90FF6E"/>
+
+            <Label>
+
+            </Label>
+
+            <Label TextColor="#90FF6E">
+
+                Resultado
+            </Label>
+
+            <Label TextColor="#707070" HorizontalTextAlignment="Center">
+                R3
+            </Label>
+
+            <Entry Placeholder="w3" PlaceholderColor="#90FF6E"  TextColor="White" BackgroundColor="Black" x:Name="W3"
+               IsReadOnly="true"/>
+
+            <Label TextColor="#707070" HorizontalTextAlignment="Center">
+                R4
+            </Label>
+
+            <Entry Placeholder="w4" PlaceholderColor="#90FF6E"  TextColor="White" BackgroundColor="Black" x:Name="W4"
+               IsReadOnly="true"/>
+
+        </StackLayout>
+
+    </ScrollView>
+
+</ContentPage>
+
